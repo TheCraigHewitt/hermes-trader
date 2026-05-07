@@ -1,0 +1,9 @@
+[Unit]
+Description=Run Hermes Trader risk-check
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 15:45:00 America/New_York
+Persistent=true
+
+[Install]
+WantedBy=timers.target

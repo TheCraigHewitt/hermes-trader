@@ -1,0 +1,9 @@
+[Unit]
+Description=Run Hermes Trader weekly-review
+
+[Timer]
+OnCalendar=Sun *-*-* 20:00:00 America/New_York
+Persistent=true
+
+[Install]
+WantedBy=timers.target

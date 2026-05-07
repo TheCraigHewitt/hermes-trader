@@ -1,0 +1,69 @@
+{
+  "snapshot_date": "2026-05-07",
+  "symbols": [
+    {
+      "ticker": "SPY",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLK",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLF",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLE",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLV",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLI",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLY",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLP",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLU",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLB",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLRE",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "XLC",
+      "sector": "ETF"
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "MSFT",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "AMZN",
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "NVDA",
+      "sector": "Technology"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[project]
+name = "hermes-trader"
+version = "0.1.0"
+description = "Paper-trading Hermes artifact"
+requires-python = ">=3.11"
+dependencies = [
+  "python-dotenv>=1.0.1",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

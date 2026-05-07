@@ -1,0 +1,9 @@
+[Unit]
+Description=Run Hermes Trader market-open
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 09:35:00 America/New_York
+Persistent=true
+
+[Install]
+WantedBy=timers.target

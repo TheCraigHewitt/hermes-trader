@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-05-07T22:23:04.613450+00:00",
+  "current_equity": 10000.0,
+  "equity_history": [],
+  "last_action": {
+    "summary": "initialized by bootstrap",
+    "ts": "2026-05-07T22:23:04.613450+00:00"
+  },
+  "name": "equal_weight_sp500",
+  "positions": [],
+  "starting_equity": 10000.0
+}
