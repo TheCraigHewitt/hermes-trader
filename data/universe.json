@@ -1,69 +1,3604 @@
 {
-  "snapshot_date": "2026-05-07",
+  "snapshot_date": "2026-05-08",
+  "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
   "symbols": [
     {
-      "ticker": "SPY",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "3M",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Conglomerates",
+      "ticker": "MMM"
     },
     {
-      "ticker": "XLK",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "A. O. Smith",
+      "sector": "Industrials",
+      "sub_industry": "Building Products",
+      "ticker": "AOS"
     },
     {
-      "ticker": "XLF",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "Abbott Laboratories",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "ABT"
     },
     {
-      "ticker": "XLE",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "AbbVie",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "ticker": "ABBV"
     },
     {
-      "ticker": "XLV",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "Accenture",
+      "sector": "Information Technology",
+      "sub_industry": "IT Consulting & Other Services",
+      "ticker": "ACN"
     },
     {
-      "ticker": "XLI",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "Adobe Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "ADBE"
     },
     {
-      "ticker": "XLY",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "Advanced Micro Devices",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "AMD"
     },
     {
-      "ticker": "XLP",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "AES Corporation",
+      "sector": "Utilities",
+      "sub_industry": "Independent Power Producers & Energy Traders",
+      "ticker": "AES"
     },
     {
-      "ticker": "XLU",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "Aflac",
+      "sector": "Financials",
+      "sub_industry": "Life & Health Insurance",
+      "ticker": "AFL"
     },
     {
-      "ticker": "XLB",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "Agilent Technologies",
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "ticker": "A"
     },
     {
-      "ticker": "XLRE",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "Air Products",
+      "sector": "Materials",
+      "sub_industry": "Industrial Gases",
+      "ticker": "APD"
     },
     {
-      "ticker": "XLC",
-      "sector": "ETF"
+      "asset_class": "common_stock",
+      "name": "Airbnb",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "ticker": "ABNB"
     },
     {
-      "ticker": "AAPL",
-      "sector": "Technology"
+      "asset_class": "common_stock",
+      "name": "Akamai Technologies",
+      "sector": "Information Technology",
+      "sub_industry": "Internet Services & Infrastructure",
+      "ticker": "AKAM"
     },
     {
-      "ticker": "MSFT",
-      "sector": "Technology"
+      "asset_class": "common_stock",
+      "name": "Albemarle Corporation",
+      "sector": "Materials",
+      "sub_industry": "Specialty Chemicals",
+      "ticker": "ALB"
     },
     {
-      "ticker": "AMZN",
-      "sector": "Consumer Discretionary"
+      "asset_class": "common_stock",
+      "name": "Alexandria Real Estate Equities",
+      "sector": "Real Estate",
+      "sub_industry": "Office REITs",
+      "ticker": "ARE"
     },
     {
-      "ticker": "NVDA",
-      "sector": "Technology"
+      "asset_class": "common_stock",
+      "name": "Align Technology",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Supplies",
+      "ticker": "ALGN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Allegion",
+      "sector": "Industrials",
+      "sub_industry": "Building Products",
+      "ticker": "ALLE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Alliant Energy",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "LNT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Allstate",
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "ticker": "ALL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Alphabet Inc. (Class A)",
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "ticker": "GOOGL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Alphabet Inc. (Class C)",
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "ticker": "GOOG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Altria",
+      "sector": "Consumer Staples",
+      "sub_industry": "Tobacco",
+      "ticker": "MO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "ticker": "AMZN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Amcor",
+      "sector": "Materials",
+      "sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "ticker": "AMCR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ameren",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "AEE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "American Electric Power",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "AEP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "American Express",
+      "sector": "Financials",
+      "sub_industry": "Consumer Finance",
+      "ticker": "AXP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "American International Group",
+      "sector": "Financials",
+      "sub_industry": "Multi-line Insurance",
+      "ticker": "AIG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "American Tower",
+      "sector": "Real Estate",
+      "sub_industry": "Telecom Tower REITs",
+      "ticker": "AMT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "American Water Works",
+      "sector": "Utilities",
+      "sub_industry": "Water Utilities",
+      "ticker": "AWK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ameriprise Financial",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "AMP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ametek",
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "ticker": "AME"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Amgen",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "ticker": "AMGN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Amphenol",
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Components",
+      "ticker": "APH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Analog Devices",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "ADI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Aon plc",
+      "sector": "Financials",
+      "sub_industry": "Insurance Brokers",
+      "ticker": "AON"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "APA Corporation",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "ticker": "APA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Apollo Global Management",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "APO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Apple Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "ticker": "AAPL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Applied Materials",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "ticker": "AMAT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "AppLovin",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "APP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Aptiv",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automotive Parts & Equipment",
+      "ticker": "APTV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Arch Capital Group",
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "ticker": "ACGL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Archer Daniels Midland",
+      "sector": "Consumer Staples",
+      "sub_industry": "Agricultural Products & Services",
+      "ticker": "ADM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ares Management",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "ARES"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Arista Networks",
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "ticker": "ANET"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Arthur J. Gallagher & Co.",
+      "sector": "Financials",
+      "sub_industry": "Insurance Brokers",
+      "ticker": "AJG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Assurant",
+      "sector": "Financials",
+      "sub_industry": "Multi-line Insurance",
+      "ticker": "AIZ"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "AT&T",
+      "sector": "Communication Services",
+      "sub_industry": "Integrated Telecommunication Services",
+      "ticker": "T"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Atmos Energy",
+      "sector": "Utilities",
+      "sub_industry": "Gas Utilities",
+      "ticker": "ATO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Autodesk",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "ADSK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Automatic Data Processing",
+      "sector": "Industrials",
+      "sub_industry": "Human Resource & Employment Services",
+      "ticker": "ADP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "AutoZone",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automotive Retail",
+      "ticker": "AZO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "AvalonBay Communities",
+      "sector": "Real Estate",
+      "sub_industry": "Multi-Family Residential REITs",
+      "ticker": "AVB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Avery Dennison",
+      "sector": "Materials",
+      "sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "ticker": "AVY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Axon Enterprise",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "AXON"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Baker Hughes",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Equipment & Services",
+      "ticker": "BKR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ball Corporation",
+      "sector": "Materials",
+      "sub_industry": "Metal, Glass & Plastic Containers",
+      "ticker": "BALL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Bank of America",
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "ticker": "BAC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Baxter International",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "BAX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Becton Dickinson",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "BDX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Berkshire Hathaway",
+      "sector": "Financials",
+      "sub_industry": "Multi-Sector Holdings",
+      "ticker": "BRK-B"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Best Buy",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Computer & Electronics Retail",
+      "ticker": "BBY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Bio-Techne",
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "ticker": "TECH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Biogen",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "ticker": "BIIB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "BlackRock",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "BLK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Blackstone Inc.",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "BX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Block, Inc.",
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "ticker": "XYZ"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "BNY Mellon",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "BK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Boeing",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "BA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Booking Holdings",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "ticker": "BKNG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Boston Scientific",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "BSX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Bristol Myers Squibb",
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "ticker": "BMY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Broadcom",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "AVGO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Broadridge Financial Solutions",
+      "sector": "Industrials",
+      "sub_industry": "Data Processing & Outsourced Services",
+      "ticker": "BR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Brown & Brown",
+      "sector": "Financials",
+      "sub_industry": "Insurance Brokers",
+      "ticker": "BRO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Brown\u2013Forman",
+      "sector": "Consumer Staples",
+      "sub_industry": "Distillers & Vintners",
+      "ticker": "BF-B"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Builders FirstSource",
+      "sector": "Industrials",
+      "sub_industry": "Building Products",
+      "ticker": "BLDR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Bunge Global",
+      "sector": "Consumer Staples",
+      "sub_industry": "Agricultural Products & Services",
+      "ticker": "BG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "BXP, Inc.",
+      "sector": "Real Estate",
+      "sub_industry": "Office REITs",
+      "ticker": "BXP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "C.H. Robinson",
+      "sector": "Industrials",
+      "sub_industry": "Air Freight & Logistics",
+      "ticker": "CHRW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cadence Design Systems",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "CDNS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Camden Property Trust",
+      "sector": "Real Estate",
+      "sub_industry": "Multi-Family Residential REITs",
+      "ticker": "CPT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Campbell's Company (The)",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "ticker": "CPB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Capital One",
+      "sector": "Financials",
+      "sub_industry": "Consumer Finance",
+      "ticker": "COF"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cardinal Health",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Distributors",
+      "ticker": "CAH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Carnival",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "ticker": "CCL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Carrier Global",
+      "sector": "Industrials",
+      "sub_industry": "Building Products",
+      "ticker": "CARR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Carvana",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automotive Retail",
+      "ticker": "CVNA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Casey's",
+      "sector": "Consumer Staples",
+      "sub_industry": "Food Retail",
+      "ticker": "CASY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Caterpillar Inc.",
+      "sector": "Industrials",
+      "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "ticker": "CAT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cboe Global Markets",
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "ticker": "CBOE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CBRE Group",
+      "sector": "Real Estate",
+      "sub_industry": "Real Estate Services",
+      "ticker": "CBRE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CDW Corporation",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Distributors",
+      "ticker": "CDW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cencora",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Distributors",
+      "ticker": "COR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Centene Corporation",
+      "sector": "Health Care",
+      "sub_industry": "Managed Health Care",
+      "ticker": "CNC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CenterPoint Energy",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "CNP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CF Industries",
+      "sector": "Materials",
+      "sub_industry": "Fertilizers & Agricultural Chemicals",
+      "ticker": "CF"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Charles River Laboratories",
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "ticker": "CRL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Charles Schwab Corporation",
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "ticker": "SCHW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Charter Communications",
+      "sector": "Communication Services",
+      "sub_industry": "Cable & Satellite",
+      "ticker": "CHTR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Chevron Corporation",
+      "sector": "Energy",
+      "sub_industry": "Integrated Oil & Gas",
+      "ticker": "CVX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Chipotle Mexican Grill",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "ticker": "CMG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Chubb Limited",
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "ticker": "CB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Church & Dwight",
+      "sector": "Consumer Staples",
+      "sub_industry": "Household Products",
+      "ticker": "CHD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ciena",
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "ticker": "CIEN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cigna",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Services",
+      "ticker": "CI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cincinnati Financial",
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "ticker": "CINF"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cintas",
+      "sector": "Industrials",
+      "sub_industry": "Diversified Support Services",
+      "ticker": "CTAS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cisco",
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "ticker": "CSCO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Citigroup",
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "ticker": "C"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Citizens Financial Group",
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "ticker": "CFG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Clorox",
+      "sector": "Consumer Staples",
+      "sub_industry": "Household Products",
+      "ticker": "CLX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CME Group",
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "ticker": "CME"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CMS Energy",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "CMS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Coca-Cola Company (The)",
+      "sector": "Consumer Staples",
+      "sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "ticker": "KO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cognizant",
+      "sector": "Information Technology",
+      "sub_industry": "IT Consulting & Other Services",
+      "ticker": "CTSH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Coherent Corp.",
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Components",
+      "ticker": "COHR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Coinbase",
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "ticker": "COIN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Colgate-Palmolive",
+      "sector": "Consumer Staples",
+      "sub_industry": "Household Products",
+      "ticker": "CL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Comcast",
+      "sector": "Communication Services",
+      "sub_industry": "Cable & Satellite",
+      "ticker": "CMCSA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Comfort Systems USA",
+      "sector": "Industrials",
+      "sub_industry": "Construction & Engineering",
+      "ticker": "FIX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Conagra Brands",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "ticker": "CAG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "ConocoPhillips",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "ticker": "COP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Consolidated Edison",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "ED"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Constellation Brands",
+      "sector": "Consumer Staples",
+      "sub_industry": "Distillers & Vintners",
+      "ticker": "STZ"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Constellation Energy",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "CEG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cooper Companies (The)",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Supplies",
+      "ticker": "COO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Copart",
+      "sector": "Industrials",
+      "sub_industry": "Diversified Support Services",
+      "ticker": "CPRT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Corning Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Components",
+      "ticker": "GLW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Corpay",
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "ticker": "CPAY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Corteva",
+      "sector": "Materials",
+      "sub_industry": "Fertilizers & Agricultural Chemicals",
+      "ticker": "CTVA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CoStar Group",
+      "sector": "Real Estate",
+      "sub_industry": "Real Estate Services",
+      "ticker": "CSGP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Costco",
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "ticker": "COST"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CRH plc",
+      "sector": "Materials",
+      "sub_industry": "Construction Materials",
+      "ticker": "CRH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CrowdStrike",
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "ticker": "CRWD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Crown Castle",
+      "sector": "Real Estate",
+      "sub_industry": "Telecom Tower REITs",
+      "ticker": "CCI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CSX Corporation",
+      "sector": "Industrials",
+      "sub_industry": "Rail Transportation",
+      "ticker": "CSX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Cummins",
+      "sector": "Industrials",
+      "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "ticker": "CMI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "CVS Health",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Services",
+      "ticker": "CVS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Danaher Corporation",
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "ticker": "DHR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "ticker": "DRI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Datadog",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "DDOG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "DaVita",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Services",
+      "ticker": "DVA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Deckers Brands",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Footwear",
+      "ticker": "DECK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Deere & Company",
+      "sector": "Industrials",
+      "sub_industry": "Agricultural & Farm Machinery",
+      "ticker": "DE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Dell Technologies",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "ticker": "DELL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Delta Air Lines",
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "ticker": "DAL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Devon Energy",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "ticker": "DVN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Dexcom",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "DXCM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Diamondback Energy",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "ticker": "FANG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Digital Realty",
+      "sector": "Real Estate",
+      "sub_industry": "Data Center REITs",
+      "ticker": "DLR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Dollar General",
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "ticker": "DG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Dollar Tree",
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "ticker": "DLTR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Dominion Energy",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "D"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Domino's",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "ticker": "DPZ"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "DoorDash",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Specialized Consumer Services",
+      "ticker": "DASH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Dover Corporation",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "DOV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Dow Inc.",
+      "sector": "Materials",
+      "sub_industry": "Commodity Chemicals",
+      "ticker": "DOW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "D. R. Horton",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Homebuilding",
+      "ticker": "DHI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "DTE Energy",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "DTE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Duke Energy",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "DUK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "DuPont",
+      "sector": "Materials",
+      "sub_industry": "Specialty Chemicals",
+      "ticker": "DD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Eaton Corporation",
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "ticker": "ETN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "eBay Inc.",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "ticker": "EBAY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "EchoStar",
+      "sector": "Communication Services",
+      "sub_industry": "Wireless Telecommunication Services",
+      "ticker": "SATS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ecolab",
+      "sector": "Materials",
+      "sub_industry": "Specialty Chemicals",
+      "ticker": "ECL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Edison International",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "EIX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Edwards Lifesciences",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "EW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Electronic Arts",
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Home Entertainment",
+      "ticker": "EA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Elevance Health",
+      "sector": "Health Care",
+      "sub_industry": "Managed Health Care",
+      "ticker": "ELV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Emcor",
+      "sector": "Industrials",
+      "sub_industry": "Construction & Engineering",
+      "ticker": "EME"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Emerson Electric",
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "ticker": "EMR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Entergy",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "ETR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "EOG Resources",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "ticker": "EOG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "EPAM Systems",
+      "sector": "Information Technology",
+      "sub_industry": "IT Consulting & Other Services",
+      "ticker": "EPAM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "EQT Corporation",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "ticker": "EQT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Equifax",
+      "sector": "Industrials",
+      "sub_industry": "Research & Consulting Services",
+      "ticker": "EFX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Equinix",
+      "sector": "Real Estate",
+      "sub_industry": "Data Center REITs",
+      "ticker": "EQIX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Equity Residential",
+      "sector": "Real Estate",
+      "sub_industry": "Multi-Family Residential REITs",
+      "ticker": "EQR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Erie Indemnity",
+      "sector": "Financials",
+      "sub_industry": "Insurance Brokers",
+      "ticker": "ERIE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Essex Property Trust",
+      "sector": "Real Estate",
+      "sub_industry": "Multi-Family Residential REITs",
+      "ticker": "ESS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Est\u00e9e Lauder Companies (The)",
+      "sector": "Consumer Staples",
+      "sub_industry": "Personal Care Products",
+      "ticker": "EL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Everest Group",
+      "sector": "Financials",
+      "sub_industry": "Reinsurance",
+      "ticker": "EG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Evergy",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "EVRG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Eversource Energy",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "ES"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Exelon",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "EXC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Expand Energy",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "ticker": "EXE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Expedia Group",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "ticker": "EXPE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Expeditors International",
+      "sector": "Industrials",
+      "sub_industry": "Air Freight & Logistics",
+      "ticker": "EXPD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Extra Space Storage",
+      "sector": "Real Estate",
+      "sub_industry": "Self-Storage REITs",
+      "ticker": "EXR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "ExxonMobil",
+      "sector": "Energy",
+      "sub_industry": "Integrated Oil & Gas",
+      "ticker": "XOM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "F5, Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "ticker": "FFIV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "FactSet",
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "ticker": "FDS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Fair Isaac",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "FICO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Fastenal",
+      "sector": "Industrials",
+      "sub_industry": "Trading Companies & Distributors",
+      "ticker": "FAST"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Federal Realty Investment Trust",
+      "sector": "Real Estate",
+      "sub_industry": "Retail REITs",
+      "ticker": "FRT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "FedEx",
+      "sector": "Industrials",
+      "sub_industry": "Air Freight & Logistics",
+      "ticker": "FDX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Fidelity National Information Services",
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "ticker": "FIS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Fifth Third Bancorp",
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "ticker": "FITB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "First Solar",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "FSLR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "FirstEnergy",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "FE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Fiserv",
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "ticker": "FISV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ford Motor Company",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "ticker": "F"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Fortinet",
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "ticker": "FTNT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Fortive",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "FTV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Fox Corporation (Class A)",
+      "sector": "Communication Services",
+      "sub_industry": "Broadcasting",
+      "ticker": "FOXA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Fox Corporation (Class B)",
+      "sector": "Communication Services",
+      "sub_industry": "Broadcasting",
+      "ticker": "FOX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Franklin Resources",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "BEN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Freeport-McMoRan",
+      "sector": "Materials",
+      "sub_industry": "Copper",
+      "ticker": "FCX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Garmin",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Consumer Electronics",
+      "ticker": "GRMN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Gartner",
+      "sector": "Information Technology",
+      "sub_industry": "IT Consulting & Other Services",
+      "ticker": "IT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "GE Aerospace",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "GE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "GE HealthCare",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "GEHC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "GE Vernova",
+      "sector": "Industrials",
+      "sub_industry": "Heavy Electrical Equipment",
+      "ticker": "GEV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Gen Digital",
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "ticker": "GEN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Generac",
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "ticker": "GNRC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "General Dynamics",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "GD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "General Mills",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "ticker": "GIS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "General Motors",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "ticker": "GM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Genuine Parts Company",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Distributors",
+      "ticker": "GPC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Gilead Sciences",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "ticker": "GILD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Global Payments",
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "ticker": "GPN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Globe Life",
+      "sector": "Financials",
+      "sub_industry": "Life & Health Insurance",
+      "ticker": "GL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "GoDaddy",
+      "sector": "Information Technology",
+      "sub_industry": "Internet Services & Infrastructure",
+      "ticker": "GDDY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Goldman Sachs",
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "ticker": "GS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Halliburton",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Equipment & Services",
+      "ticker": "HAL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Hartford (The)",
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "ticker": "HIG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Hasbro",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Leisure Products",
+      "ticker": "HAS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "HCA Healthcare",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Facilities",
+      "ticker": "HCA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Healthpeak Properties",
+      "sector": "Real Estate",
+      "sub_industry": "Health Care REITs",
+      "ticker": "DOC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Henry Schein",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Distributors",
+      "ticker": "HSIC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Hershey Company (The)",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "ticker": "HSY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Hewlett Packard Enterprise",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "ticker": "HPE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Hilton Worldwide",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "ticker": "HLT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Home Depot (The)",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Home Improvement Retail",
+      "ticker": "HD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Honeywell",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Conglomerates",
+      "ticker": "HON"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Hormel Foods",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "ticker": "HRL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Host Hotels & Resorts",
+      "sector": "Real Estate",
+      "sub_industry": "Hotel & Resort REITs",
+      "ticker": "HST"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Howmet Aerospace",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "HWM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "HP Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "ticker": "HPQ"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Hubbell Incorporated",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "HUBB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Humana",
+      "sector": "Health Care",
+      "sub_industry": "Managed Health Care",
+      "ticker": "HUM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Huntington Bancshares",
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "ticker": "HBAN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Huntington Ingalls Industries",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "HII"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "IBM",
+      "sector": "Information Technology",
+      "sub_industry": "IT Consulting & Other Services",
+      "ticker": "IBM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "IDEX Corporation",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "IEX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Idexx Laboratories",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "IDXX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Illinois Tool Works",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "ITW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Incyte",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "ticker": "INCY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ingersoll Rand",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "IR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Insulet Corporation",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "PODD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Intel",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "INTC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Interactive Brokers",
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "ticker": "IBKR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "ticker": "ICE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "International Flavors & Fragrances",
+      "sector": "Materials",
+      "sub_industry": "Specialty Chemicals",
+      "ticker": "IFF"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "International Paper",
+      "sector": "Materials",
+      "sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "ticker": "IP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Intuit",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "INTU"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Intuitive Surgical",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "ISRG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Invesco",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "IVZ"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Invitation Homes",
+      "sector": "Real Estate",
+      "sub_industry": "Single-Family Residential REITs",
+      "ticker": "INVH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "IQVIA",
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "ticker": "IQV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Iron Mountain",
+      "sector": "Real Estate",
+      "sub_industry": "Other Specialized REITs",
+      "ticker": "IRM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "J.B. Hunt",
+      "sector": "Industrials",
+      "sub_industry": "Cargo Ground Transportation",
+      "ticker": "JBHT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Jabil",
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Manufacturing Services",
+      "ticker": "JBL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Jack Henry & Associates",
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "ticker": "JKHY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Jacobs Solutions",
+      "sector": "Industrials",
+      "sub_industry": "Construction & Engineering",
+      "ticker": "J"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Johnson & Johnson",
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "ticker": "JNJ"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Johnson Controls",
+      "sector": "Industrials",
+      "sub_industry": "Building Products",
+      "ticker": "JCI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "JPMorgan Chase",
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "ticker": "JPM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Kenvue",
+      "sector": "Consumer Staples",
+      "sub_industry": "Personal Care Products",
+      "ticker": "KVUE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Keurig Dr Pepper",
+      "sector": "Consumer Staples",
+      "sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "ticker": "KDP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "KeyCorp",
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "ticker": "KEY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Keysight Technologies",
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Equipment & Instruments",
+      "ticker": "KEYS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Kimberly-Clark",
+      "sector": "Consumer Staples",
+      "sub_industry": "Household Products",
+      "ticker": "KMB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Kimco Realty",
+      "sector": "Real Estate",
+      "sub_industry": "Retail REITs",
+      "ticker": "KIM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Kinder Morgan",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Storage & Transportation",
+      "ticker": "KMI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "KKR & Co.",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "KKR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "KLA Corporation",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "ticker": "KLAC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Kraft Heinz",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "ticker": "KHC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Kroger",
+      "sector": "Consumer Staples",
+      "sub_industry": "Food Retail",
+      "ticker": "KR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "L3Harris",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "LHX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Labcorp",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Services",
+      "ticker": "LH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Lam Research",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "ticker": "LRCX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Las Vegas Sands",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Casinos & Gaming",
+      "ticker": "LVS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Leidos",
+      "sector": "Industrials",
+      "sub_industry": "Diversified Support Services",
+      "ticker": "LDOS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Lennar",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Homebuilding",
+      "ticker": "LEN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Lennox International",
+      "sector": "Industrials",
+      "sub_industry": "Building Products",
+      "ticker": "LII"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Lilly (Eli)",
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "ticker": "LLY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Linde plc",
+      "sector": "Materials",
+      "sub_industry": "Industrial Gases",
+      "ticker": "LIN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Live Nation Entertainment",
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "ticker": "LYV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Lockheed Martin",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "LMT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Loews Corporation",
+      "sector": "Financials",
+      "sub_industry": "Multi-line Insurance",
+      "ticker": "L"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Lowe's",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Home Improvement Retail",
+      "ticker": "LOW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Lululemon Athletica",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel, Accessories & Luxury Goods",
+      "ticker": "LULU"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Lumentum",
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "ticker": "LITE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "LyondellBasell",
+      "sector": "Materials",
+      "sub_industry": "Specialty Chemicals",
+      "ticker": "LYB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "M&T Bank",
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "ticker": "MTB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Marathon Petroleum",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Refining & Marketing",
+      "ticker": "MPC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Marriott International",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "ticker": "MAR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Marsh McLennan",
+      "sector": "Financials",
+      "sub_industry": "Insurance Brokers",
+      "ticker": "MRSH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Martin Marietta Materials",
+      "sector": "Materials",
+      "sub_industry": "Construction Materials",
+      "ticker": "MLM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Masco",
+      "sector": "Industrials",
+      "sub_industry": "Building Products",
+      "ticker": "MAS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "ticker": "MA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "McCormick & Company",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "ticker": "MKC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "McDonald's",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "ticker": "MCD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "McKesson Corporation",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Distributors",
+      "ticker": "MCK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Medtronic",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "MDT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Merck & Co.",
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "ticker": "MRK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Meta Platforms",
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "ticker": "META"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "MetLife",
+      "sector": "Financials",
+      "sub_industry": "Life & Health Insurance",
+      "ticker": "MET"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Mettler Toledo",
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "ticker": "MTD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "MGM Resorts",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Casinos & Gaming",
+      "ticker": "MGM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Microchip Technology",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "MCHP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Micron Technology",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "MU"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Microsoft",
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "ticker": "MSFT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Mid-America Apartment Communities",
+      "sector": "Real Estate",
+      "sub_industry": "Multi-Family Residential REITs",
+      "ticker": "MAA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Moderna",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "ticker": "MRNA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Molson Coors Beverage Company",
+      "sector": "Consumer Staples",
+      "sub_industry": "Brewers",
+      "ticker": "TAP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Mondelez International",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "ticker": "MDLZ"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Monolithic Power Systems",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "MPWR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Monster Beverage",
+      "sector": "Consumer Staples",
+      "sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "ticker": "MNST"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Moody's Corporation",
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "ticker": "MCO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Morgan Stanley",
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "ticker": "MS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Mosaic Company (The)",
+      "sector": "Materials",
+      "sub_industry": "Fertilizers & Agricultural Chemicals",
+      "ticker": "MOS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Motorola Solutions",
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "ticker": "MSI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "MSCI Inc.",
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "ticker": "MSCI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "ticker": "NDAQ"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "NetApp",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "ticker": "NTAP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Netflix",
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "ticker": "NFLX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Newmont",
+      "sector": "Materials",
+      "sub_industry": "Gold",
+      "ticker": "NEM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "News Corp (Class A)",
+      "sector": "Communication Services",
+      "sub_industry": "Publishing",
+      "ticker": "NWSA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "News Corp (Class B)",
+      "sector": "Communication Services",
+      "sub_industry": "Publishing",
+      "ticker": "NWS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "NextEra Energy",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "NEE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Nike, Inc.",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel, Accessories & Luxury Goods",
+      "ticker": "NKE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "NiSource",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "NI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Nordson Corporation",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "NDSN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Norfolk Southern",
+      "sector": "Industrials",
+      "sub_industry": "Rail Transportation",
+      "ticker": "NSC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Northern Trust",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "NTRS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Northrop Grumman",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "NOC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Norwegian Cruise Line Holdings",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "ticker": "NCLH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "NRG Energy",
+      "sector": "Utilities",
+      "sub_industry": "Independent Power Producers & Energy Traders",
+      "ticker": "NRG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Nucor",
+      "sector": "Materials",
+      "sub_industry": "Steel",
+      "ticker": "NUE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Nvidia",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "NVDA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "NVR, Inc.",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Homebuilding",
+      "ticker": "NVR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "NXP Semiconductors",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "NXPI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "O\u2019Reilly Automotive",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automotive Retail",
+      "ticker": "ORLY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Occidental Petroleum",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "ticker": "OXY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Old Dominion",
+      "sector": "Industrials",
+      "sub_industry": "Cargo Ground Transportation",
+      "ticker": "ODFL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Omnicom Group",
+      "sector": "Communication Services",
+      "sub_industry": "Advertising",
+      "ticker": "OMC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "ON Semiconductor",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "ON"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Oneok",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Storage & Transportation",
+      "ticker": "OKE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Oracle Corporation",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "ORCL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Otis Worldwide",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "OTIS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Paccar",
+      "sector": "Industrials",
+      "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "ticker": "PCAR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Packaging Corporation of America",
+      "sector": "Materials",
+      "sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "ticker": "PKG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Palantir Technologies",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "PLTR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Palo Alto Networks",
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "ticker": "PANW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Paramount Skydance Corporation",
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "ticker": "PSKY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Parker Hannifin",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "PH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Paychex",
+      "sector": "Industrials",
+      "sub_industry": "Human Resource & Employment Services",
+      "ticker": "PAYX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "PayPal",
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "ticker": "PYPL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Pentair",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "PNR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "PepsiCo",
+      "sector": "Consumer Staples",
+      "sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "ticker": "PEP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Pfizer",
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "ticker": "PFE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "PG&E Corporation",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "PCG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Philip Morris International",
+      "sector": "Consumer Staples",
+      "sub_industry": "Tobacco",
+      "ticker": "PM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Phillips 66",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Refining & Marketing",
+      "ticker": "PSX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Pinnacle West Capital",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "PNW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "PNC Financial Services",
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "ticker": "PNC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Pool Corporation",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Distributors",
+      "ticker": "POOL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "PPG Industries",
+      "sector": "Materials",
+      "sub_industry": "Specialty Chemicals",
+      "ticker": "PPG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "PPL Corporation",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "PPL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Principal Financial Group",
+      "sector": "Financials",
+      "sub_industry": "Life & Health Insurance",
+      "ticker": "PFG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Procter & Gamble",
+      "sector": "Consumer Staples",
+      "sub_industry": "Personal Care Products",
+      "ticker": "PG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Progressive Corporation",
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "ticker": "PGR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Prologis",
+      "sector": "Real Estate",
+      "sub_industry": "Industrial REITs",
+      "ticker": "PLD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Prudential Financial",
+      "sector": "Financials",
+      "sub_industry": "Life & Health Insurance",
+      "ticker": "PRU"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Public Service Enterprise Group",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "PEG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "PTC Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "PTC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Public Storage",
+      "sector": "Real Estate",
+      "sub_industry": "Self-Storage REITs",
+      "ticker": "PSA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "PulteGroup",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Homebuilding",
+      "ticker": "PHM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Quanta Services",
+      "sector": "Industrials",
+      "sub_industry": "Construction & Engineering",
+      "ticker": "PWR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Qualcomm",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "QCOM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Quest Diagnostics",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Services",
+      "ticker": "DGX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Qnity Electronics",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "ticker": "Q"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ralph Lauren Corporation",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel, Accessories & Luxury Goods",
+      "ticker": "RL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Raymond James Financial",
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "ticker": "RJF"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "RTX Corporation",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "RTX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Realty Income",
+      "sector": "Real Estate",
+      "sub_industry": "Retail REITs",
+      "ticker": "O"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Regency Centers",
+      "sector": "Real Estate",
+      "sub_industry": "Retail REITs",
+      "ticker": "REG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Regeneron Pharmaceuticals",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "ticker": "REGN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Regions Financial Corporation",
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "ticker": "RF"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Republic Services",
+      "sector": "Industrials",
+      "sub_industry": "Environmental & Facilities Services",
+      "ticker": "RSG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "ResMed",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "RMD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Revvity",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "RVTY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Robinhood Markets",
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "ticker": "HOOD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Rockwell Automation",
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "ticker": "ROK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Rollins, Inc.",
+      "sector": "Industrials",
+      "sub_industry": "Environmental & Facilities Services",
+      "ticker": "ROL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Roper Technologies",
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Equipment & Instruments",
+      "ticker": "ROP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ross Stores",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel Retail",
+      "ticker": "ROST"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Royal Caribbean Group",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "ticker": "RCL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "S&P Global",
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "ticker": "SPGI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Salesforce",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "CRM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Sandisk",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "ticker": "SNDK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "SBA Communications",
+      "sector": "Real Estate",
+      "sub_industry": "Telecom Tower REITs",
+      "ticker": "SBAC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Schlumberger",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Equipment & Services",
+      "ticker": "SLB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Seagate Technology",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "ticker": "STX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Sempra",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "SRE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "ServiceNow",
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "ticker": "NOW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Sherwin-Williams",
+      "sector": "Materials",
+      "sub_industry": "Specialty Chemicals",
+      "ticker": "SHW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Simon Property Group",
+      "sector": "Real Estate",
+      "sub_industry": "Retail REITs",
+      "ticker": "SPG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Skyworks Solutions",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "SWKS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "J.M. Smucker Company (The)",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "ticker": "SJM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Smurfit Westrock",
+      "sector": "Materials",
+      "sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "ticker": "SW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Snap-on",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "SNA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Solventum",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Technology",
+      "ticker": "SOLV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Southern Company",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "SO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Southwest Airlines",
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "ticker": "LUV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Stanley Black & Decker",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "SWK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Starbucks",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "ticker": "SBUX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "State Street Corporation",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "STT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Steel Dynamics",
+      "sector": "Materials",
+      "sub_industry": "Steel",
+      "ticker": "STLD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Steris",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "STE"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Stryker Corporation",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "SYK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Supermicro",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "ticker": "SMCI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Synchrony Financial",
+      "sector": "Financials",
+      "sub_industry": "Consumer Finance",
+      "ticker": "SYF"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Synopsys",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "SNPS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Sysco",
+      "sector": "Consumer Staples",
+      "sub_industry": "Food Distributors",
+      "ticker": "SYY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "T-Mobile US",
+      "sector": "Communication Services",
+      "sub_industry": "Wireless Telecommunication Services",
+      "ticker": "TMUS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "T. Rowe Price",
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "ticker": "TROW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Take-Two Interactive",
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Home Entertainment",
+      "ticker": "TTWO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Tapestry, Inc.",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel, Accessories & Luxury Goods",
+      "ticker": "TPR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Targa Resources",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Storage & Transportation",
+      "ticker": "TRGP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Target Corporation",
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "ticker": "TGT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "TE Connectivity",
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Manufacturing Services",
+      "ticker": "TEL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Teledyne Technologies",
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Equipment & Instruments",
+      "ticker": "TDY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Teradyne",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "ticker": "TER"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "ticker": "TSLA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Texas Instruments",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "ticker": "TXN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Texas Pacific Land Corporation",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "ticker": "TPL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Textron",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "TXT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Thermo Fisher Scientific",
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "ticker": "TMO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "TJX Companies",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel Retail",
+      "ticker": "TJX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "TKO Group Holdings",
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "ticker": "TKO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Trade Desk (The)",
+      "sector": "Communication Services",
+      "sub_industry": "Advertising",
+      "ticker": "TTD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Tractor Supply",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Other Specialty Retail",
+      "ticker": "TSCO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Trane Technologies",
+      "sector": "Industrials",
+      "sub_industry": "Building Products",
+      "ticker": "TT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "TransDigm Group",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "ticker": "TDG"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Travelers Companies (The)",
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "ticker": "TRV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Trimble Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "TRMB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Truist Financial",
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "ticker": "TFC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Tyler Technologies",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "TYL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Tyson Foods",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "ticker": "TSN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "U.S. Bancorp",
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "ticker": "USB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Uber",
+      "sector": "Industrials",
+      "sub_industry": "Passenger Ground Transportation",
+      "ticker": "UBER"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "UDR, Inc.",
+      "sector": "Real Estate",
+      "sub_industry": "Multi-Family Residential REITs",
+      "ticker": "UDR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ulta Beauty",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Other Specialty Retail",
+      "ticker": "ULTA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Union Pacific Corporation",
+      "sector": "Industrials",
+      "sub_industry": "Rail Transportation",
+      "ticker": "UNP"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "United Airlines Holdings",
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "ticker": "UAL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "United Parcel Service",
+      "sector": "Industrials",
+      "sub_industry": "Air Freight & Logistics",
+      "ticker": "UPS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "United Rentals",
+      "sector": "Industrials",
+      "sub_industry": "Trading Companies & Distributors",
+      "ticker": "URI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "UnitedHealth Group",
+      "sector": "Health Care",
+      "sub_industry": "Managed Health Care",
+      "ticker": "UNH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Universal Health Services",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Facilities",
+      "ticker": "UHS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Valero Energy",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Refining & Marketing",
+      "ticker": "VLO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Veeva Systems",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Technology",
+      "ticker": "VEEV"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Ventas",
+      "sector": "Real Estate",
+      "sub_industry": "Health Care REITs",
+      "ticker": "VTR"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Veralto",
+      "sector": "Industrials",
+      "sub_industry": "Environmental & Facilities Services",
+      "ticker": "VLTO"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Verisign",
+      "sector": "Information Technology",
+      "sub_industry": "Internet Services & Infrastructure",
+      "ticker": "VRSN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Verisk Analytics",
+      "sector": "Industrials",
+      "sub_industry": "Research & Consulting Services",
+      "ticker": "VRSK"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Verizon",
+      "sector": "Communication Services",
+      "sub_industry": "Integrated Telecommunication Services",
+      "ticker": "VZ"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Vertex Pharmaceuticals",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "ticker": "VRTX"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Vertiv",
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "ticker": "VRT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Viatris",
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "ticker": "VTRS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Vici Properties",
+      "sector": "Real Estate",
+      "sub_industry": "Hotel & Resort REITs",
+      "ticker": "VICI"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "ticker": "V"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Vistra Corp.",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "VST"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Vulcan Materials Company",
+      "sector": "Materials",
+      "sub_industry": "Construction Materials",
+      "ticker": "VMC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "W. R. Berkley Corporation",
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "ticker": "WRB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "W. W. Grainger",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "GWW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Wabtec",
+      "sector": "Industrials",
+      "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "ticker": "WAB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Walmart",
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "ticker": "WMT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "ticker": "DIS"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Warner Bros. Discovery",
+      "sector": "Communication Services",
+      "sub_industry": "Broadcasting",
+      "ticker": "WBD"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Waste Management",
+      "sector": "Industrials",
+      "sub_industry": "Environmental & Facilities Services",
+      "ticker": "WM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Waters Corporation",
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "ticker": "WAT"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "WEC Energy Group",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "ticker": "WEC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Wells Fargo",
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "ticker": "WFC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Welltower",
+      "sector": "Real Estate",
+      "sub_industry": "Health Care REITs",
+      "ticker": "WELL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "West Pharmaceutical Services",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Supplies",
+      "ticker": "WST"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Western Digital",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "ticker": "WDC"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Weyerhaeuser",
+      "sector": "Real Estate",
+      "sub_industry": "Timber REITs",
+      "ticker": "WY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Williams-Sonoma, Inc.",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Homefurnishing Retail",
+      "ticker": "WSM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Williams Companies",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Storage & Transportation",
+      "ticker": "WMB"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Willis Towers Watson",
+      "sector": "Financials",
+      "sub_industry": "Insurance Brokers",
+      "ticker": "WTW"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Workday, Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "ticker": "WDAY"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Wynn Resorts",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Casinos & Gaming",
+      "ticker": "WYNN"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Xcel Energy",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "ticker": "XEL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Xylem Inc.",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "ticker": "XYL"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Yum! Brands",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "ticker": "YUM"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Zebra Technologies",
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Equipment & Instruments",
+      "ticker": "ZBRA"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Zimmer Biomet",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "ticker": "ZBH"
+    },
+    {
+      "asset_class": "common_stock",
+      "name": "Zoetis",
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "ticker": "ZTS"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Technology Select Sector ETF",
+      "sector": "Technology",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLK"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Financials Select Sector ETF",
+      "sector": "Financials",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLF"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Energy Select Sector ETF",
+      "sector": "Energy",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLE"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Health Care Select Sector ETF",
+      "sector": "Health Care",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLV"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Industrials Select Sector ETF",
+      "sector": "Industrials",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLI"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Consumer Discretionary Select Sector ETF",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLY"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Consumer Staples Select Sector ETF",
+      "sector": "Consumer Staples",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLP"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Utilities Select Sector ETF",
+      "sector": "Utilities",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLU"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Materials Select Sector ETF",
+      "sector": "Materials",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLB"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Real Estate Select Sector ETF",
+      "sector": "Real Estate",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLRE"
+    },
+    {
+      "asset_class": "sector_etf",
+      "name": "SPDR Communication Services Select Sector ETF",
+      "sector": "Communication Services",
+      "sub_industry": "Sector ETF",
+      "ticker": "XLC"
     }
   ]
 }
