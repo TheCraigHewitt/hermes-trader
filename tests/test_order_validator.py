@@ -14,7 +14,7 @@ def ctx(tmp_path, **overrides):
     write_universe(tmp_path)
     base = dict(
         root=tmp_path, routine="market_open", caller="hermes", account_id="acct_h",
-        hermes_account_id="acct_h", baseline_account_ids={"spy": "acct_spy"},
+        hermes_account_id="acct_h",
         real_money="false", equity=10000.0, sector_exposure={}, open_positions=[],
     )
     base.update(overrides)
@@ -33,15 +33,22 @@ def test_real_money_true_rejected_case_sensitive(tmp_path):
     assert "REAL_MONEY" in result.reason
 
 
-def test_account_id_mismatch_rejected(tmp_path):
+def test_hermes_account_id_mismatch_rejected(tmp_path):
     result = validate_order_request(order(), ctx(tmp_path, account_id="wrong"))
     assert result.ok is False
     assert "account" in result.reason.lower()
 
 
-def test_baseline_to_hermes_account_rejected(tmp_path):
+def test_baseline_caller_rejected_because_baselines_never_order(tmp_path):
     result = validate_order_request(order(ticker="SPY", sector="ETF"), ctx(tmp_path, caller="baseline:spy", account_id="acct_h"))
     assert result.ok is False
+    assert "account" in result.reason.lower()
+
+
+def test_baselines_tick_order_tool_rejected(tmp_path):
+    result = validate_order_request(order(ticker="SPY", sector="ETF"), ctx(tmp_path, routine="baselines_tick"))
+    assert result.ok is False
+    assert "baselines_tick" in result.reason
 
 
 def test_pre_market_order_tool_rejected(tmp_path):

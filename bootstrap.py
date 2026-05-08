@@ -8,12 +8,10 @@ from pathlib import Path
 from agent.tools.memory_write import atomic_write_json, atomic_write_text, append_jsonl, write_plan
 from adapters.alpaca import AlpacaClient
 from adapters.types import AccountSnapshot
+from baselines import equal_weight_sp500, naive_quiver_copy, spy_buy_and_hold
 
 REQUIRED_ENV = [
     "ANTHROPIC_API_KEY", "ALPACA_API_KEY", "ALPACA_SECRET_KEY", "ALPACA_BASE_URL", "ALPACA_PAPER_ACCOUNT_ID",
-    "ALPACA_API_KEY_BASELINE_SPY", "ALPACA_SECRET_KEY_BASELINE_SPY", "ALPACA_PAPER_ACCOUNT_ID_BASELINE_SPY",
-    "ALPACA_API_KEY_BASELINE_EW", "ALPACA_SECRET_KEY_BASELINE_EW", "ALPACA_PAPER_ACCOUNT_ID_BASELINE_EW",
-    "ALPACA_API_KEY_BASELINE_QUIVER", "ALPACA_SECRET_KEY_BASELINE_QUIVER", "ALPACA_PAPER_ACCOUNT_ID_BASELINE_QUIVER",
     "QUIVERQUANT_API_KEY", "WHALEWISDOM_API_KEY", "REAL_MONEY", "DASHBOARD_BUCKET_URL", "DASHBOARD_WRITE_KEY",
 ]
 
@@ -47,38 +45,51 @@ def validate_env(values: dict[str, str]) -> list[str]:
 
 
 def validate_alpaca_accounts(values: dict[str, str], *, client_factory=None) -> dict[str, AccountSnapshot]:
-    """Verify live Alpaca paper accounts match configured IDs.
+    """Verify the single live Alpaca paper account used by Hermes.
 
-    This is dependency-injected for tests so CI never needs real credentials.
-    The Hermes account must start at $10,000 ± 1% per the build spec.
+    Baselines are synthetic equity curves and must never validate or call
+    broker-backed Alpaca accounts.
     """
     factory = client_factory or (lambda api_key, secret, base_url: AlpacaClient(api_key, secret, base_url=base_url))
-    base_url = values["ALPACA_BASE_URL"]
-    specs = {
-        "hermes": ("ALPACA_API_KEY", "ALPACA_SECRET_KEY", "ALPACA_PAPER_ACCOUNT_ID"),
-        "baseline_spy": ("ALPACA_API_KEY_BASELINE_SPY", "ALPACA_SECRET_KEY_BASELINE_SPY", "ALPACA_PAPER_ACCOUNT_ID_BASELINE_SPY"),
-        "baseline_ew": ("ALPACA_API_KEY_BASELINE_EW", "ALPACA_SECRET_KEY_BASELINE_EW", "ALPACA_PAPER_ACCOUNT_ID_BASELINE_EW"),
-        "baseline_quiver": ("ALPACA_API_KEY_BASELINE_QUIVER", "ALPACA_SECRET_KEY_BASELINE_QUIVER", "ALPACA_PAPER_ACCOUNT_ID_BASELINE_QUIVER"),
+    client = factory(values["ALPACA_API_KEY"], values["ALPACA_SECRET_KEY"], values["ALPACA_BASE_URL"])
+    snapshot = client.account()
+    expected = values["ALPACA_PAPER_ACCOUNT_ID"]
+    if snapshot.account_id != expected:
+        raise SystemExit(f"hermes Alpaca account mismatch: expected {expected}, got {snapshot.account_id}")
+    if not 9900.0 <= snapshot.equity <= 10100.0:
+        raise SystemExit(f"Hermes account equity must be $10,000 ± 1%; got ${snapshot.equity:,.2f}")
+    return {"hermes": snapshot}
+
+
+def _sp500_stock_tickers(root: Path) -> list[str]:
+    import json
+
+    data = json.loads((root / "data" / "universe.json").read_text(encoding="utf-8"))
+    return [
+        item["ticker"]
+        for item in data.get("symbols", [])
+        if item.get("asset_class") == "common_stock" or (item.get("asset_class") is None and item.get("ticker") not in {"XLK", "XLF", "XLE", "XLV", "XLI", "XLY", "XLP", "XLU", "XLB", "XLRE", "XLC", "SPY"})
+    ]
+
+
+def initialize_synthetic_baselines(root: Path, *, price_feed, now: str) -> dict[str, dict]:
+    """Initialize deterministic, broker-free baseline states from day-1 closes."""
+    tickers = _sp500_stock_tickers(root)
+    states = {
+        "spy_buy_and_hold": spy_buy_and_hold.initial_state(price_feed=price_feed, now=now),
+        "equal_weight_sp500": equal_weight_sp500.initial_state(tickers=tickers, price_feed=price_feed, now=now),
+        "naive_quiver_copy": naive_quiver_copy.initial_state(now=now),
     }
-    snapshots: dict[str, AccountSnapshot] = {}
-    for label, (key_name, secret_name, account_id_name) in specs.items():
-        client = factory(values[key_name], values[secret_name], base_url)
-        snapshot = client.account()
-        expected = values[account_id_name]
-        if snapshot.account_id != expected:
-            raise SystemExit(f"{label} Alpaca account mismatch: expected {expected}, got {snapshot.account_id}")
-        snapshots[label] = snapshot
-    hermes_equity = snapshots["hermes"].equity
-    if not 9900.0 <= hermes_equity <= 10100.0:
-        raise SystemExit(f"Hermes account equity must be $10,000 ± 1%; got ${hermes_equity:,.2f}")
-    return snapshots
+    for name, state in states.items():
+        atomic_write_json(root / "memory" / "baselines" / f"{name}.json", state)
+    return states
 
 
 def already_bootstrapped(root: Path) -> bool:
     return (root / "memory" / ".bootstrapped").exists()
 
 
-def bootstrap(root: Path, *, skip_external: bool = False, today: date | None = None) -> str:
+def bootstrap(root: Path, *, skip_external: bool = False, today: date | None = None, price_feed=None) -> str:
     if already_bootstrapped(root):
         return "already bootstrapped — refusing to overwrite"
     values = load_env(root)
@@ -97,16 +108,22 @@ def bootstrap(root: Path, *, skip_external: bool = False, today: date | None = N
         positions_state["equity"] = hermes_account.equity
         positions_state["cash"] = hermes_account.cash
     atomic_write_json(root / "memory" / "positions.json", positions_state)
-    for name in ["spy_buy_and_hold", "equal_weight_sp500", "naive_quiver_copy"]:
-        atomic_write_json(root / "memory" / "baselines" / f"{name}.json", {
-            "as_of": now,
-            "name": name,
-            "starting_equity": 10000.0,
-            "current_equity": 10000.0,
-            "equity_history": [],
-            "positions": [],
-            "last_action": {"ts": now, "summary": "initialized by bootstrap"},
-        })
+    if price_feed is not None:
+        initialize_synthetic_baselines(root, price_feed=price_feed, now=now)
+    else:
+        for name in ["spy_buy_and_hold", "equal_weight_sp500", "naive_quiver_copy"]:
+            cash = 10000.0 if name == "naive_quiver_copy" else 0.0
+            atomic_write_json(root / "memory" / "baselines" / f"{name}.json", {
+                "as_of": now,
+                "name": name,
+                "synthetic": True,
+                "starting_equity": 10000.0,
+                "current_equity": 10000.0,
+                "cash": cash,
+                "equity_history": [],
+                "positions": [],
+                "last_action": {"ts": now, "summary": "initialized by bootstrap without price feed"},
+            })
     append_jsonl(root / "memory" / "cost.jsonl", {"ts": now, "routine": "bootstrap", "model": None, "input_tokens": 0, "output_tokens": 0, "usd": 0})
     append_jsonl(root / "memory" / "equity_peaks.jsonl", {"ts": now, "equity": 10000.0})
     atomic_write_text(root / "memory" / ".bootstrapped", now + "\n")

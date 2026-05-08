@@ -1,12 +1,12 @@
 from __future__ import annotations
 
 import json
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 
 from guardrails.position_caps import AccountState, ExistingPosition, OrderIntent, ValidationResult, validate_order
 
-ORDER_ROUTINES = {"market_open", "risk_check", "baselines_tick", "bootstrap"}
+ORDER_ROUTINES = {"market_open", "risk_check", "bootstrap"}
 
 @dataclass(frozen=True)
 class OrderRequest:
@@ -25,11 +25,10 @@ class ValidationContext:
     caller: str
     account_id: str
     hermes_account_id: str
-    baseline_account_ids: dict[str, str] = field(default_factory=dict)
     real_money: str = "false"
     equity: float = 0.0
-    sector_exposure: dict[str, float] = field(default_factory=dict)
-    open_positions: list[ExistingPosition] = field(default_factory=list)
+    sector_exposure: dict[str, float] | None = None
+    open_positions: list[ExistingPosition] | None = None
 
 
 def _load_universe(root: Path) -> dict[str, str]:
@@ -39,12 +38,7 @@ def _load_universe(root: Path) -> dict[str, str]:
 
 
 def _account_matches(ctx: ValidationContext) -> bool:
-    if ctx.caller == "hermes":
-        return ctx.account_id == ctx.hermes_account_id
-    if ctx.caller.startswith("baseline:"):
-        name = ctx.caller.split(":", 1)[1]
-        return ctx.account_id == ctx.baseline_account_ids.get(name)
-    return False
+    return ctx.caller == "hermes" and ctx.account_id == ctx.hermes_account_id
 
 
 def validate_order_request(order: OrderRequest, ctx: ValidationContext) -> ValidationResult:
@@ -57,8 +51,8 @@ def validate_order_request(order: OrderRequest, ctx: ValidationContext) -> Valid
     universe = _load_universe(Path(ctx.root))
     if order.ticker not in universe:
         return ValidationResult(False, "ticker outside locked universe")
-    if order.side.lower() == "buy" and order.trail_pct is None and ctx.caller == "hermes":
+    if order.side.lower() == "buy" and order.trail_pct is None:
         return ValidationResult(False, "trailing stop required on every Hermes entry")
     if order.trail_pct is not None and order.trail_pct > 15.0:
         return ValidationResult(False, "trailing stop cannot be wider than 15%")
-    return validate_order(OrderIntent(order.ticker, order.notional, universe[order.ticker]), AccountState(ctx.equity, ctx.open_positions, ctx.sector_exposure))
+    return validate_order(OrderIntent(order.ticker, order.notional, universe[order.ticker]), AccountState(ctx.equity, ctx.open_positions or [], ctx.sector_exposure or {}))
