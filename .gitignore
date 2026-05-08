@@ -8,3 +8,7 @@ memory/*.local.*
 dashboard/state.json
 .pytest_cache/
 .ruff_cache/
+*.swp
+*.swo
+.*.swp
+.*.swo
